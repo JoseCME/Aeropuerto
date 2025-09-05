@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/titleApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_color"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp" />
+
+    <TextView
+        android:id="@+id/subtitleApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_subtitle"
+        android:textSize="16sp"
+        android:textColor="@android:color/darker_gray"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/titleApp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnNewRegistration"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="@string/new_registration"
+        android:textSize="18sp"
+        android:drawableLeft="@android:drawable/ic_menu_add"
+        android:drawablePadding="12dp"
+        app:layout_constraintTop_toBottomOf="@id/subtitleApp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="64dp" />
+
+    <Button
+        android:id="@+id/btnViewStats"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="@string/view_statistics"
+        android:textSize="18sp"
+        android:drawableLeft="@android:drawable/ic_menu_sort_by_size"
+        android:drawablePadding="12dp"
+        app:layout_constraintTop_toBottomOf="@id/btnNewRegistration"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnViewRecords"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="@string/view_records"
+        android:textSize="18sp"
+        android:drawableLeft="@android:drawable/ic_menu_agenda"
+        android:drawablePadding="12dp"
+        app:layout_constraintTop_toBottomOf="@id/btnViewStats"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

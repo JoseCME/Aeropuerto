@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Aeropuerto</string>
+    <string name="app_title">Control de Registro Aeroportuario</string>
+    <string name="app_subtitle">Sistema de cronometraje para registro de usuarios</string>
+    <string name="new_registration">Nuevo Registro</string>
+    <string name="view_statistics">Ver Estadísticas</string>
+    <string name="view_records">Ver Registros</string>
+
+    <!-- Form Activity -->
+    <string name="form_title">Registro de Usuario</string>
+    <string name="nombre_hint">Nombre</string>
+    <string name="apellido_hint">Apellido</string>
+    <string name="nacionalidad_hint">Nacionalidad</string>
+    <string name="pasaporte_hint">Número de Pasaporte</string>
+    <string name="datos_biometricos">Datos Biométricos (Opcional)</string>
+    <string name="foto_checkbox">Capturar Foto</string>
+    <string name="huella_checkbox">Capturar Huella</string>
+    <string name="retina_checkbox">Capturar Retina</string>
+    <string name="save_registration">Guardar Registro</string>
+    <string name="cancel_registration">Cancelar</string>
+    <string name="timer_label">Tiempo transcurrido:</string>
+
+    <!-- Validation messages -->
+    <string name="error_empty_field">Este campo es obligatorio</string>
+    <string name="error_save_failed">Error al guardar el registro</string>
+    <string name="registration_saved">Registro guardado exitosamente</string>
+    <string name="registration_cancelled">Registro cancelado</string>
+
+    <!-- Stats Activity -->
+    <string name="stats_title">Estadísticas</string>
+    <string name="export_data">Exportar Datos</string>
+    <string name="avg_time_by_nationality">Tiempo promedio por nacionalidad</string>
+
+    <!-- Records Activity -->
+    <string name="records_title">Registros de Usuarios</string>
+    <string name="no_records">No hay registros disponibles</string>
+</resources>
